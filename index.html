@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emme 2000 Villongo | Specialisti in Sistemi di Sicurezza Bergamo e Brescia</title>
-  <meta name="description" content="Emme 2000 — Specialisti in sistemi di sicurezza a Villongo (BG), attivi in tutta la provincia di Bergamo e Brescia. Installazione allarmi, videosorveglianza, cancelli automatici e impianti elettrici. Preventivo gratuito." />
+  <title>Emme 2000 Villongo | Sicurezza, allarmi e impianti — BG e BS</title>
+  <meta name="description" content="Emme 2000, Villongo (BG): allarmi, videosorveglianza, domotica, cancelli e impianti elettrici a Bergamo e Brescia. Sopralluogo e preventivo gratuiti." />
   <meta name="keywords" content="sistemi sicurezza Bergamo, impianto allarme Bergamo, videosorveglianza Bergamo, cancelli automatici Bergamo, elettricista Bergamo, sicurezza Brescia, Emme 2000" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Emme 2000" />
   <link rel="canonical" href="https://www.emme2000impiantielettrici.it/" />
   <meta property="og:title" content="Emme 2000 Villongo — Specialisti in Sistemi di Sicurezza Bergamo e Brescia" />
-  <meta property="og:description" content="Installazione professionale di allarmi, videosorveglianza, cancelli automatici e impianti elettrici a Villongo (BG) e in tutta la provincia di Bergamo e Brescia. Preventivo gratuito." />
+  <meta property="og:description" content="Emme 2000, Villongo (BG): allarmi, videosorveglianza, domotica, cancelli e impianti elettrici a Bergamo e Brescia. Sopralluogo e preventivo gratuiti." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.emme2000impiantielettrici.it/" />
   <meta property="og:image" content="https://www.emme2000impiantielettrici.it/capannone.jpg" />
@@ -242,7 +242,6 @@
     .ap-check { color: var(--blue); font-size: 1.1rem; margin-bottom: 0.6rem; }
     .ap-title { font-size: 0.85rem; font-weight: 700; color: var(--pure); margin-bottom: 0.3rem; }
     .ap-desc { font-size: 0.78rem; color: var(--mid); line-height: 1.6; }
-    .hero { min-height: auto; padding-top: 3rem; padding-bottom: 3rem; }
     @media (max-width: 900px) { .apertura-inner { grid-template-columns: 1fr; gap: 2rem; } .apertura-top { padding-top: 6.5rem; } }
     @media (max-width: 680px) { .apertura-grid { grid-template-columns: 1fr; } }
     /* ── APERTURA ── */
@@ -342,9 +341,11 @@
     .privacy-label{display:block;font-family:'Inter',sans-serif;font-size:0.82rem;color:var(--mid);line-height:1.6;text-transform:none;letter-spacing:0;cursor:pointer;}
     .privacy-label a{color:var(--blue-light);text-decoration:underline;}
   </style>
+  <link rel="stylesheet" href="emme-ui.css" />
 </head>
 <body>
 
+<div class="top-strip">● Apriremo ad Aprile 2027 · <a href="#contatti">prenota il sopralluogo gratuito</a></div>
 <!-- NAV -->
 <nav>
   <div class="nav-inner">
@@ -376,74 +377,37 @@
   <a href="#contatti" class="nav-cta" onclick="toggleMenu()">Preventivo gratuito</a>
 </div>
 
-<!-- APERTURA (in evidenza) -->
-<section class="apertura-top" id="apertura">
-  <div class="container apertura-inner">
-    <div>
-      <span class="apertura-badge">● In arrivo</span>
-      <h2 class="apertura-title">Apriremo ad<br/><span>Aprile 2027</span></h2>
-      <p class="apertura-sub">L'apertura ufficiale con partita IVA è prevista per Aprile 2027.</p>
-      <a href="#contatti" class="btn-blue">Prenota il sopralluogo →</a>
-    </div>
-    <div class="apertura-grid">
-      <div class="ap-item"><div class="ap-check">✔</div><div class="ap-title">Sopralluogo gratuito</div><div class="ap-desc">Prenotalo ora</div></div>
-      <div class="ap-item"><div class="ap-check">✔</div><div class="ap-title">Preventivo senza impegno</div><div class="ap-desc">Chiaro e dettagliato, dopo il sopralluogo.</div></div>
-      <div class="ap-item"><div class="ap-check">✔</div><div class="ap-title">Bergamo e Brescia</div><div class="ap-desc">Interveniamo in entrambe le province.</div></div>
-      <div class="ap-item"><div class="ap-check">✔</div><div class="ap-title">Esperienza sul campo</div><div class="ap-desc">Anni di lavoro su impianti elettrici e sicurezza.</div></div>
-    </div>
-  </div>
-</section>
-
 <!-- HERO -->
-<section class="hero">
+<section class="hero hero-home">
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="container hero-inner">
     <div>
+      <div class="hero-label">Villongo (BG) · Bergamo e Brescia</div>
       <h1>Specialisti in<br/><em>Sistemi di Sicurezza</em></h1>
       <p class="hero-slogan">Your Security, our Mission</p>
-      <p>Con sede a Villongo, progettiamo e installiamo sistemi d'allarme, videosorveglianza e impianti elettrici professionali per abitazioni e aziende in tutta la provincia di Bergamo e Brescia.</p>
+      <p>Progettiamo e installiamo sistemi d'allarme, videosorveglianza, domotica e impianti elettrici per abitazioni e aziende. Prima il sopralluogo gratuito, poi un preventivo chiaro e scritto.</p>
       <div class="hero-actions">
-        <a href="#contatti" class="btn-blue">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 1h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.94 6.94l1.51-1.51a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
-          Preventivo gratuito
-        </a>
-        <a href="#servizi" class="btn-ghost">Scopri i servizi →</a>
+        <a href="#contatti" class="btn-blue">Richiedi un sopralluogo gratuito →</a>
+        <a href="#servizi" class="btn-ghost">Scopri i servizi</a>
       </div>
+    </div>
+    <div class="hero-visual">
+      <img src="lavoro-videocitofono-came-ingresso.jpg" alt="Videocitofono con telecamera incassato in un muro di pietra" class="hero-img-main" width="600" height="500" />
+      <div class="hero-chip b"><i></i>Rispondi dal telefono, anche fuori casa</div>
+      <div class="hero-chip a"><i></i>Allarme, video e domotica in un'unica app</div>
     </div>
   </div>
 </section>
 
 <!-- TRUST BAR -->
-<div class="trust-bar">
-  <div class="container trust-inner">
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-      Abilitazione DM 37/08
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-      Dichiarazione di conformità
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      Interventi rapidi
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
-      Nessun subappalto
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-      Provincia di Bergamo
-    </div>
-  </div>
-</div>
+<div class="trust-strip"><div class="container"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Sopralluogo gratuito</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Preventivo scritto e senza impegno</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Dichiarazione di conformità DM 37/08</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Bergamo e Brescia</span></div></div>
 
 <!-- SICUREZZA -->
-<section class="section security-section" id="sicurezza">
+<section class="section security-section lt" id="sicurezza">
   <div class="container security-grid">
     <div>
+      <div class="section-label">Sicurezza</div>
       <h2 class="section-title">Sistemi di sicurezza professionali</h2>
       <p class="section-sub">Progettiamo soluzioni su misura per proteggere la tua abitazione o azienda — dai sistemi d'allarme alle telecamere HD, fino al controllo remoto da smartphone.</p>
       <div class="security-features">
@@ -453,7 +417,7 @@
           </div>
           <div>
             <div class="sf-title">Sistemi d'allarme antintrusione</div>
-            <div class="sf-desc">Centrali Inim, Ajax, Bentel con sensori perimetrali e volumetrici. Controllo da smartphone 24/7.</div>
+            <div class="sf-desc">Centrali Inim, Ajax, Bentel con sensori perimetrali e volumetrici. Controllo da smartphone, quando vuoi.</div>
           </div>
         </div>
         <div class="sf-item">
@@ -505,12 +469,12 @@
         <div class="sbig-title">Perché un impianto professionale?</div>
         <div class="sbig-desc">La differenza tra un sistema economico e uno professionale si vede nel tempo — in termini di affidabilità, assenza di falsi allarmi e assistenza post-installazione.</div>
         <div class="sbig-list">
-          <div class="sbig-list-item">Nessun falso allarme grazie a sensori certificati</div>
+          <div class="sbig-list-item">Meno falsi allarmi con sensori scelti e tarati sull'ambiente</div>
           <div class="sbig-list-item">App stabile e notifiche in tempo reale</div>
-          <div class="sbig-list-item">Garanzia e assistenza post-installazione</div>
+          <div class="sbig-list-item">Garanzia di legge e assistenza dopo l'installazione</div>
           <div class="sbig-list-item">Batterie tampone per continuità anche senza corrente</div>
           <div class="sbig-list-item">Installazione a norma con documentazione</div>
-          <div class="sbig-list-item">Brand certificati: Inim · Ajax · Uniview · Dahua</div>
+          <div class="sbig-list-item">Marchi: Inim · Ajax · Uniview · Dahua</div>
         </div>
       </div>
     </div>
@@ -530,7 +494,7 @@
         <div class="svc-body">
           <span class="svc-badge">Core</span>
           <div class="svc-title">Sistemi d'allarme</div>
-          <div class="svc-desc">Antintrusione perimetrale e volumetrica, centrali certificate, gestione remota da smartphone.</div>
+          <div class="svc-desc">Antintrusione perimetrale e volumetrica, centrali affidabili, gestione remota da smartphone.</div>
           <span class="svc-btn">Scopri</span>
         </div>
       </a>
@@ -614,11 +578,12 @@
   </div>
 </section>
 
+<section class="section galleria" id="lavori" style="background:var(--dark);"><div class="container"><div class="section-label">Dal campo</div><h2 class="section-title">Impianti curati nei dettagli</h2><p class="section-sub">Quadri, centrali, cablaggi e illuminazione: dal lavoro dietro la placca al punto luce finito.</p><div class="gallery "><figure><img src="lavoro-quadro-elettrico-etichettato.jpg" alt="Quadro elettrico da incasso con interruttori differenziali e linee etichettate" loading="lazy" decoding="async" /><figcaption>Quadro elettrico con tutte le linee etichettate</figcaption></figure><figure><img src="lavoro-centrale-allarme-inim.jpg" alt="Centrale d'allarme Inim con alimentatore e comunicatore GSM 2G cablata in modo ordinato" loading="lazy" decoding="async" /><figcaption>Centrale Inim con comunicatore GSM e cablaggi ordinati</figcaption></figure><figure><img src="lavoro-centrale-cancello-automatico.jpg" alt="Centrale di comando per cancello automatico installata in quadro stagno" loading="lazy" decoding="async" /><figcaption>Centrale di comando di un cancello automatico, cablata e protetta</figcaption></figure><figure><img src="lavoro-scatola-derivazione-ordinata.jpg" alt="Scatola di derivazione con conduttori ordinati e fascettati" loading="lazy" decoding="async" /><figcaption>Scatola di derivazione: conduttori ordinati e fascettati</figcaption></figure><figure><img src="lavoro-tastiera-allarme-inim.jpg" alt="Tastiera di comando di un sistema d'allarme Inim installata a parete" loading="lazy" decoding="async" /><figcaption>Tastiera di comando a parete del sistema d'allarme</figcaption></figure><figure><img src="lavoro-posa-tubazioni-impianto.jpg" alt="Posa di tubazioni corrugate per un impianto elettrico in un cantiere di ristrutturazione" loading="lazy" decoding="async" /><figcaption>Posa delle tubazioni in fase di cantiere</figcaption></figure><figure><img src="lavoro-illuminazione-specchio-led-bagno.jpg" alt="Specchio da bagno con retroilluminazione LED a luce calda e comandi touch" loading="lazy" decoding="async" /><figcaption>Specchio con retroilluminazione LED e comandi touch</figcaption></figure><figure><img src="lavoro-illuminazione-binario-faretti-neri.jpg" alt="Binario nero a soffitto con faretti LED orientabili" loading="lazy" decoding="async" /><figcaption>Binario con faretti LED orientabili</figcaption></figure><figure><img src="lavoro-illuminazione-plafoniera-spirale-led.jpg" alt="Plafoniera LED a spirale accesa a soffitto in una camera" loading="lazy" decoding="async" /><figcaption>Plafoniera LED a spirale</figcaption></figure></div></div></section>
 <!-- BRAND -->
 <section class="section brand-section">
   <div class="container">
-    <h2 class="section-title">I brand che installiamo</h2>
-    <p class="section-sub">Lavoriamo esclusivamente con produttori certificati, leader nel settore della sicurezza e dell'impiantistica.</p>
+    <h2 class="section-title">I marchi con cui lavoriamo</h2>
+    <p class="section-sub">Scegliamo marchi affidabili e diffusi in Italia, con assistenza e ricambi facili da reperire.</p>
     <div class="brand-grid">
       <div class="brand-item"><span>Inim</span></div>
       <div class="brand-item"><span>Ajax</span></div>
@@ -641,7 +606,7 @@
 </section>
 
 <!-- BLOG -->
-<section class="section" style="background:var(--black);border-top:1px solid rgba(255,255,255,0.06);">
+<section class="section" id="articoli" style="background:var(--black);border-top:1px solid rgba(255,255,255,0.06);">
   <div class="container">
     <div style="margin-bottom:3rem;">
       <h2 class="section-title">Dal nostro blog</h2>
@@ -667,7 +632,7 @@
         </div>
         <div style="padding:1.6rem;display:flex;flex-direction:column;gap:1rem;flex:1;">
           <h3 style="font-size:1rem;font-weight:700;color:#FFFFFF;letter-spacing:-0.01em;line-height:1.35;">Perché installare telecamere di videosorveglianza oggi</h3>
-          <p style="font-size:0.83rem;color:var(--light);line-height:1.7;flex:1;">I sistemi di videosorveglianza sono evoluti enormemente. Scopri come le telecamere HD con visione notturna e controllo remoto proteggono la tua proprietà 24/7.</p>
+          <p style="font-size:0.83rem;color:var(--light);line-height:1.7;flex:1;">I sistemi di videosorveglianza sono evoluti enormemente. Scopri come le telecamere HD con visione notturna e controllo remoto proteggono la tua proprietà giorno e notte.</p>
           <span style="display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;background:var(--blue);color:#fff;font-size:0.76rem;font-weight:600;padding:0.6rem 1.2rem;border-radius:6px;transition:background 0.2s;">Leggi di più</span>
         </div>
       </a>
@@ -729,7 +694,7 @@
   <div class="container" style="max-width:640px;">
     <div>
       <h2 class="section-title">Parliamone</h2>
-      <p class="section-sub" style="margin-bottom:0;">Richiedi un preventivo o un sopralluogo gratuito. Rispondiamo entro 24 ore.</p>
+      <p class="section-sub" style="margin-bottom:0;">Richiedi un preventivo o un sopralluogo gratuito. Rispondiamo di norma entro un giorno lavorativo.</p>
       <div class="contact-links">
         <a href="tel:+393520334436" class="cl">
           <div class="cl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012.18 1h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006.94 6.94l1.51-1.51a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></div>
