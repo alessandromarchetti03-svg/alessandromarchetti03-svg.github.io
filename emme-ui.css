@@ -208,3 +208,22 @@ footer{background:#080808;border-top:1px solid var(--line);}
 .gallery-note{margin-top:1.2rem;font-size:.85rem;color:#9AA6BA;}
 .hero-img,.hero-img-main{object-fit:cover;}
 @media(max-width:900px){.gallery figure,.gallery.two figure,.gallery.one figure{max-width:none;flex:1 1 100%;}}
+
+/* CARD SERVIZI COLORATE */
+.svc-card{border-color:rgba(255,255,255,0.07);}
+.svc-card:hover{border-color:var(--c,#1B6EF3);}
+.svc-card .svc-badge{background:var(--c,#1B6EF3);}
+.svc-card .svc-btn{border-color:var(--c)!important;color:#fff!important;}
+.svc-card:hover .svc-btn{background:var(--c)!important;border-color:var(--c)!important;color:#fff!important;}
+.svc-card[style*="#E6B800"]:hover .svc-btn{color:#2B2200!important;}
+.svc-card[style*="#C62828"]{border-color:rgba(198,40,40,.55);}
+/* sezioni chiare: galleria e blog */
+.lt .gallery figure{background:#fff;border:1px solid #DDE4F0;}
+.lt .gallery figcaption{color:var(--ink2);}
+
+/* blog su sezione chiara */
+#articoli.lt .blog-grid>a{background:#fff!important;border:1px solid #DDE4F0!important;}
+#articoli.lt .blog-grid>a:hover{background:#F8FAFE!important;}
+#articoli.lt .blog-grid h3{color:var(--ink)!important;}
+#articoli.lt .blog-grid p{color:var(--ink2)!important;}
+#articoli.lt .blog-grid>a>div:last-child span,#articoli.lt .blog-grid>a>div:last-child div{color:inherit;}
